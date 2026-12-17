@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
   <title id="hero-dark-title">Jimmy — Systems &amp; Low-Latency Developer</title>
-  <desc id="hero-dark-desc">GitHub profile header for Jimmy, based in Uzbekistan, focused on Rust, C, eBPF/XDP, and Linux systems tooling.</desc>
+  <desc id="hero-dark-desc">GitHub profile header for Jimmy, based in Uzbekistan, focused on Rust, C (eBPF/XDP), C++ (Qt 6/QML), and systems tooling.</desc>
   <defs>
     <pattern id="dot-grid-dark" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#21262d" />
@@ -27,7 +27,7 @@
     <text x="42" y="49" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="2">UZBEKISTAN  //  SYSTEMS &amp; LOW-LATENCY</text>
 
     <text x="28" y="100" fill="#f0f6fc" font-size="42" font-weight="700" letter-spacing="-0.5">Jimmy</text>
-    <text x="28" y="131" fill="#8b949e" font-size="14.5" font-weight="400">Linux kernel internals, eBPF/XDP, Rust tooling &amp; zero-bloat engineering.</text>
+    <text x="28" y="131" fill="#8b949e" font-size="14.5" font-weight="400">eBPF/XDP networking, Rust tooling, C++/Qt 6 &amp; zero-bloat engineering.</text>
 
     <!-- Focus pills -->
     <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">
@@ -35,13 +35,17 @@
       <circle cx="43" cy="169" r="3.5" fill="#e08256" />
       <text x="54" y="173" fill="#f0f6fc">Rust · egui</text>
 
-      <rect x="150" y="156" width="136" height="26" rx="6" fill="#161b22" stroke="#3fb950" stroke-opacity="0.55" />
-      <circle cx="165" cy="169" r="3.5" fill="#3fb950" />
-      <text x="176" y="173" fill="#f0f6fc">C · eBPF / XDP</text>
+      <rect x="148" y="156" width="124" height="26" rx="6" fill="#161b22" stroke="#3fb950" stroke-opacity="0.55" />
+      <circle cx="163" cy="169" r="3.5" fill="#3fb950" />
+      <text x="174" y="173" fill="#f0f6fc">C · eBPF/XDP</text>
 
-      <rect x="296" y="156" width="174" height="26" rx="6" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.55" />
-      <circle cx="311" cy="169" r="3.5" fill="#58a6ff" />
-      <text x="322" y="173" fill="#f0f6fc">Python · Systems CLI</text>
+      <rect x="280" y="156" width="138" height="26" rx="6" fill="#161b22" stroke="#a371f7" stroke-opacity="0.55" />
+      <circle cx="295" cy="169" r="3.5" fill="#a371f7" />
+      <text x="306" y="173" fill="#f0f6fc">C++ · Qt 6/QML</text>
+
+      <rect x="426" y="156" width="122" height="26" rx="6" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.55" />
+      <circle cx="441" cy="169" r="3.5" fill="#58a6ff" />
+      <text x="452" y="173" fill="#f0f6fc">Python · CLI</text>
     </g>
   </g>
 
@@ -62,7 +66,7 @@
       <text x="698" y="113" fill="#f0f6fc">Uzbekistan</text>
 
       <text x="618" y="138" fill="#6e7681">FOCUS</text>
-      <text x="698" y="138" fill="#f0f6fc">Rust · C · Linux</text>
+      <text x="698" y="138" fill="#f0f6fc">Rust · C/C++ · Linux</text>
 
       <text x="618" y="163" fill="#6e7681">UPSTREAM</text>
       <text x="698" y="163" fill="#58a6ff">gdown · scapy</text>

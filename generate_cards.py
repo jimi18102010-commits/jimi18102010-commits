@@ -26,6 +26,7 @@ THEMES = {
         "blue": "#58a6ff",
         "emerald": "#3fb950",
         "amber": "#e08256",
+        "purple": "#a371f7",
         "pill_stroke_opacity": "0.55",
         "dot_opacity": "0.6",
     },
@@ -40,6 +41,7 @@ THEMES = {
         "blue": "#0969da",
         "emerald": "#1a7f37",
         "amber": "#bc4c00",
+        "purple": "#8250df",
         "pill_stroke_opacity": "0.45",
         "dot_opacity": "0.55",
     },
@@ -213,7 +215,7 @@ def render_hero_svg(age: int, theme: str = "dark") -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="hero-{theme}-title hero-{theme}-desc">
   <title id="hero-{theme}-title">Jimmy — Systems &amp; Low-Latency Developer</title>
-  <desc id="hero-{theme}-desc">GitHub profile header for Jimmy, based in Uzbekistan, focused on Rust, C, eBPF/XDP, and Linux systems tooling.</desc>
+  <desc id="hero-{theme}-desc">GitHub profile header for Jimmy, based in Uzbekistan, focused on Rust, C (eBPF/XDP), C++ (Qt 6/QML), and systems tooling.</desc>
   <defs>
     <pattern id="dot-grid-{theme}" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="{c['grid']}" />
@@ -240,7 +242,7 @@ def render_hero_svg(age: int, theme: str = "dark") -> str:
     <text x="42" y="49" fill="{c['secondary']}" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" letter-spacing="2">UZBEKISTAN  //  SYSTEMS &amp; LOW-LATENCY</text>
 
     <text x="28" y="100" fill="{c['primary']}" font-size="42" font-weight="700" letter-spacing="-0.5">Jimmy</text>
-    <text x="28" y="131" fill="{c['secondary']}" font-size="14.5" font-weight="400">Linux kernel internals, eBPF/XDP, Rust tooling &amp; zero-bloat engineering.</text>
+    <text x="28" y="131" fill="{c['secondary']}" font-size="14.5" font-weight="400">eBPF/XDP networking, Rust tooling, C++/Qt 6 &amp; zero-bloat engineering.</text>
 
     <!-- Focus pills -->
     <g font-family="{FONT_MONO}" font-size="11.5" font-weight="600">
@@ -248,13 +250,17 @@ def render_hero_svg(age: int, theme: str = "dark") -> str:
       <circle cx="43" cy="169" r="3.5" fill="{c['amber']}" />
       <text x="54" y="173" fill="{c['primary']}">Rust · egui</text>
 
-      <rect x="150" y="156" width="136" height="26" rx="6" fill="{c['card_bg']}" stroke="{c['emerald']}" stroke-opacity="{c['pill_stroke_opacity']}" />
-      <circle cx="165" cy="169" r="3.5" fill="{c['emerald']}" />
-      <text x="176" y="173" fill="{c['primary']}">C · eBPF / XDP</text>
+      <rect x="148" y="156" width="124" height="26" rx="6" fill="{c['card_bg']}" stroke="{c['emerald']}" stroke-opacity="{c['pill_stroke_opacity']}" />
+      <circle cx="163" cy="169" r="3.5" fill="{c['emerald']}" />
+      <text x="174" y="173" fill="{c['primary']}">C · eBPF/XDP</text>
 
-      <rect x="296" y="156" width="174" height="26" rx="6" fill="{c['card_bg']}" stroke="{c['blue']}" stroke-opacity="{c['pill_stroke_opacity']}" />
-      <circle cx="311" cy="169" r="3.5" fill="{c['blue']}" />
-      <text x="322" y="173" fill="{c['primary']}">Python · Systems CLI</text>
+      <rect x="280" y="156" width="138" height="26" rx="6" fill="{c['card_bg']}" stroke="{c['purple']}" stroke-opacity="{c['pill_stroke_opacity']}" />
+      <circle cx="295" cy="169" r="3.5" fill="{c['purple']}" />
+      <text x="306" y="173" fill="{c['primary']}">C++ · Qt 6/QML</text>
+
+      <rect x="426" y="156" width="122" height="26" rx="6" fill="{c['card_bg']}" stroke="{c['blue']}" stroke-opacity="{c['pill_stroke_opacity']}" />
+      <circle cx="441" cy="169" r="3.5" fill="{c['blue']}" />
+      <text x="452" y="173" fill="{c['primary']}">Python · CLI</text>
     </g>
   </g>
 
@@ -275,7 +281,7 @@ def render_hero_svg(age: int, theme: str = "dark") -> str:
       <text x="698" y="113" fill="{c['primary']}">Uzbekistan</text>
 
       <text x="618" y="138" fill="{c['muted']}">FOCUS</text>
-      <text x="698" y="138" fill="{c['primary']}">Rust · C · Linux</text>
+      <text x="698" y="138" fill="{c['primary']}">Rust · C/C++ · Linux</text>
 
       <text x="618" y="163" fill="{c['muted']}">UPSTREAM</text>
       <text x="698" y="163" fill="{c['blue']}">gdown · scapy</text>

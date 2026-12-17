@@ -21,10 +21,13 @@ class ProfileStatsTests(unittest.TestCase):
             svg = gc.render_hero_svg(16, theme=theme)
             root = ET.fromstring(svg)
             self.assertTrue(root.tag.endswith("svg"))
+            self.assertEqual(root.attrib.get("viewBox"), "0 0 900 220")
             self.assertIn(">Jimmy<", svg)
             self.assertNotIn("Jimmiy", svg)
             self.assertIn("16 y.o.", svg)
             self.assertNotIn("15 y.o.", svg)
+            self.assertIn("C++ · Qt 6/QML", svg)
+            self.assertIn("Rust · C/C++ · Linux", svg)
 
     def test_collect_stats_pagination_and_filtering(self):
         calls = []
